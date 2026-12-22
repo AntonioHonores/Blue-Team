@@ -39,7 +39,7 @@ Se verificó la disponibilidad de la página de autenticación del Dashboard, co
 
 Instalación de herramienta curl.
 `curl` permite transferir datos desde o hacia un servidor usando protocolos como HTTP, HTTPS o FTP directamente desde la terminal, sin necesidad de un navegador web.
-![captura](adjunto/Pasted%20image%2020261214215854.png|700)
+![captura](adjunto/Pasted%20image%2020261214215854.png)
 
 Instale la clave GPG.
 ```bash
